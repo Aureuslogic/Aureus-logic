@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+body {
+  background-color: #f4f9f4;
+  color: #0f281e;
+}
+
+@layer utilities {
+  .gold-gradient {
+    background: linear-gradient(135deg, #c5a059 0%, #e5c579 50%, #c5a059 100%);
+  }
+
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #c5a059 0%, #b08d45 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .highlight-underline {
+    text-decoration: underline;
+    text-decoration-color: #c5a059;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 4px;
+  }
+
+  .aureus-bg {
+    background-color: #f4f9f4;
+  }
+
+  .aureus-gold {
+    color: #c5a059;
+  }
+
+  .aureus-gold-bg {
+    background-color: #c5a059;
+  }
+
+  .aureus-dark {
+    color: #0f281e;
+  }
+
+  .aureus-dark-bg {
+    background-color: #0f281e;
+  }
+
+  .aureus-muted {
+    color: #6b7c75;
+  }
+}
+
+
+::selection {
+  background-color: #0f6d1e;
+  color: #ffffff; 
+}
+
+::-moz-selection {
+  background-color: #0f6d1e;
+  color: #ffffff;
+}
+
+.buttonNew{
+  background-color: #c5a059;
+}
