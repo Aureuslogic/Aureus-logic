@@ -12,12 +12,12 @@ export default function HeroSection() {
 
   return (
     <header className="relative pt-12 pb-20 px-6 md:px-12 max-w-5xl mx-auto text-center">
-       <a
+       {/* <a
         href='/online-launch'
         className="inline-block gold-gradient text-white px-8 py-4 rounded font-medium tracking-wide shadow-md hover:shadow-xl hover:scale-105 transition-all transform duration-300 uppercase text-xl"
       >
        Online Launch
-      </a>
+      </a> */}
       <br />
       <br />
       <div className="inline-block mb-6 px-3 py-1 border border-aureus-gold rounded-full text-xs font-bold tracking-widest text-aureus-gold uppercase">
@@ -56,13 +56,13 @@ export default function HeroSection() {
           </div>
         </div>
       </div>
-
+{/* 
       <a
         href='/online-launch'
         className="inline-block gold-gradient text-white px-8 py-4 rounded font-medium tracking-wide shadow-md hover:shadow-xl hover:scale-105 transition-all transform duration-300 uppercase text-xl"
       >
        Online Launch
-      </a>
+      </a> */}
     </header>
   );
 }
