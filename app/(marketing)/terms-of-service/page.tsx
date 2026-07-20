@@ -14,7 +14,7 @@ export default function TermsOfServicePage() {
       lastUpdated="January 2025"
     >
       <div className="mb-8">
-        <h2 className="text-3xl font-serif font-bold text-aureus-dark mb-4">
+        <h2 className="text-3xl font-serif font-bold text-ink mb-4">
           Aureus Logic
         </h2>
       </div>
@@ -125,11 +125,11 @@ export default function TermsOfServicePage() {
         </p>
       </LegalSection>
 
-      <div className="mt-12 p-6 bg-aureus-bg border-l-4 border-aureus-gold rounded">
-        <p className="font-bold text-aureus-dark mb-4">
+      <div className="mt-12 p-6 bg-panel-2 border-l-4 border-gold rounded">
+        <p className="font-bold text-ink mb-4">
           Important Notice
         </p>
-        <p className="text-aureus-dark">
+        <p className="text-ink">
           These Terms of Service are designed to operate within the FCA
           regulatory perimeter. By using Aureus Logic, you acknowledge that the
           service is educational in nature and does not constitute regulated

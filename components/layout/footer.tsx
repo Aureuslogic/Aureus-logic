@@ -1,60 +1,62 @@
+import Link from 'next/link';
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-aureus-dark text-white py-12 border-t border-gray-800">
+    <footer className="border-t border-line bg-panel py-12 text-ink">
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-sm">
         <div>
-          <h3 className="font-serif font-bold text-xl mb-4 aureus-gold">
+          <h3 className="font-serif font-bold text-xl mb-4 text-gold-light">
             AUREUS LOGIC
           </h3>
-          <p className="text-gray-800">
+          <p className="text-dim">
             Moving traders from reaction to control through non linear decision
             governance.
           </p>
         </div>
         <div>
-          <h4 className="font-bold mb-4 aureus-gold">Product</h4>
-          <ul className="space-y-2 text-gray-800">
+          <h4 className="font-bold mb-4 text-gold">Product</h4>
+          <ul className="space-y-2 text-dim">
             <li>
-              <a href="https://aureuslogic.com/#" className="hover:text-black transition-colors">
+              <a href="https://aureuslogic.com/#" className="hover:text-gold-light transition-colors">
                 Aureus Logic Framework
               </a>
             </li>
             <li>
-              <a href="#" className="hover:text-black transition-colors">
+              <a href="#" className="hover:text-gold-light transition-colors">
                 The Banker&apos;s Code Bundle
               </a>
             </li>
             <li>
-              <a href="#" className="hover:text-black transition-colors">
+              <Link href="/game" className="hover:text-gold-light transition-colors">
                 War Room Access
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
         <div>
-          <h4 className="font-bold mb-4 aureus-gold">Legal</h4>
-          <ul className="space-y-2 text-gray-800">
+          <h4 className="font-bold mb-4 text-gold">Legal</h4>
+          <ul className="space-y-2 text-dim">
             <li>
-              <a href="/privacy-policy" className="hover:text-black transition-colors">
+              <Link href="/privacy-policy" className="hover:text-gold-light transition-colors">
                 Privacy Policy
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/terms-of-service" className="hover:text-black transition-colors">
+              <Link href="/terms-of-service" className="hover:text-gold-light transition-colors">
                 Terms of Service
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/risk-disclosure" className="hover:text-black transition-colors">
+              <Link href="/risk-disclosure" className="hover:text-gold-light transition-colors">
                 Risk Disclosure
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
       </div>
-      <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-gray-800 text-center text-xs text-gray-500">
+      <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-line text-center text-xs text-dim">
         &copy; {currentYear} Aureus Logic. All Rights Reserved. Aureus Logic is
         a decision support tool, not financial advice.
       </div>

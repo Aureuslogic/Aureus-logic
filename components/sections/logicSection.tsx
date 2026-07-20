@@ -33,10 +33,10 @@ export default function LogicEngineSection() {
   return (
     <section className="py-20 px-6 max-w-7xl mx-auto">
       <div className="text-center mb-16">
-        <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">
+        <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4 text-ink">
           The Logic Engine
         </h2>
-        <p className="text-aureus-muted">
+        <p className="text-dim">
           A bounded autonomous decision asset.
         </p>
       </div>
@@ -46,21 +46,15 @@ export default function LogicEngineSection() {
           <div
             key={index}
             className={`${
-              feature.highlight ? 'bg-gray-50' : 'bg-white'
-            } p-8 shadow-sm hover:shadow-md transition-shadow border-t-4 border-aureus-gold`}
+              feature.highlight ? 'bg-panel-2' : 'bg-panel'
+            } p-8 border border-line border-t-4 border-t-gold rounded-b-lg transition-colors hover:border-gold`}
           >
-            <h4
-              className={`font-bold text-lg mb-3 ${
-                feature.highlight ? 'text-aureus-dark' : ''
-              }`}
-            >
+            <h4 className="font-bold text-lg mb-3 text-ink">
               {feature.title}
             </h4>
             <p
               className={`text-sm ${
-                feature.highlight
-                  ? 'text-aureus-dark font-medium'
-                  : 'text-aureus-muted'
+                feature.highlight ? 'text-ink font-medium' : 'text-dim'
               }`}
             >
               {feature.description}

@@ -1,70 +1,94 @@
 @import "tailwindcss";
 
-:root {
-  --font-inter: 'Inter', sans-serif;
-  --font-playfair: 'Playfair Display', serif;
+@theme {
+  /* Surfaces */
+  --color-navy: #070d1a;
+  --color-panel: #0d1626;
+  --color-panel-2: #111d33;
+  --color-line: #1e2c47;
+
+  /* Brand accent */
+  --color-gold: #c9a227;
+  --color-gold-light: #e7c873;
+
+  /* Typography */
+  --color-ink: #e9e6dd;
+  --color-dim: #9aa3b5;
+
+  /* Decision verdicts */
+  --color-success: #2fbf71;
+  --color-warn: #e0a83a;
+  --color-danger: #e05252;
+  --color-danger-deep: #8b1e1e;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: #f4f9f4;
-  color: #0f281e;
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--color-navy);
+  color: var(--color-ink);
 }
 
-@layer utilities {
-  .gold-gradient {
-    background: linear-gradient(135deg, #c5a059 0%, #e5c579 50%, #c5a059 100%);
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 500px at 80% -10%, rgba(201, 162, 39, 0.08), transparent 60%),
+    radial-gradient(700px 400px at 10% 110%, rgba(47, 93, 191, 0.07), transparent 60%);
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+::-moz-selection {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+@layer components {
+  .kicker {
+    @apply inline-block rounded-full border border-gold px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold;
   }
 
-  .text-gold-gradient {
-    background: linear-gradient(135deg, #c5a059 0%, #b08d45 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  .panel {
+    @apply rounded-xl border border-line bg-panel;
   }
 
   .highlight-underline {
     text-decoration: underline;
-    text-decoration-color: #c5a059;
+    text-decoration-color: var(--color-gold);
     text-decoration-thickness: 3px;
     text-underline-offset: 4px;
   }
 
-  .aureus-bg {
-    background-color: #f4f9f4;
+  .text-gold-gradient {
+    background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 50%, var(--color-gold) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
   }
 
-  .aureus-gold {
-    color: #c5a059;
+  .gold-gradient {
+    background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
   }
 
-  .aureus-gold-bg {
-    background-color: #c5a059;
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md bg-gold px-9 py-4 text-[13px] font-bold uppercase tracking-[0.12em] text-navy transition-all duration-200 hover:-translate-y-px hover:bg-gold-light disabled:pointer-events-none disabled:opacity-40;
   }
 
-  .aureus-dark {
-    color: #0f281e;
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-md border border-gold bg-transparent px-9 py-4 text-[13px] font-bold uppercase tracking-[0.12em] text-gold-light transition-all duration-200 hover:bg-gold/10 disabled:pointer-events-none disabled:opacity-40;
   }
-
-  .aureus-dark-bg {
-    background-color: #0f281e;
-  }
-
-  .aureus-muted {
-    color: #6b7c75;
-  }
-}
-
-
-::selection {
-  background-color: #0f6d1e;
-  color: #ffffff; 
-}
-
-::-moz-selection {
-  background-color: #0f6d1e;
-  color: #ffffff;
-}
-
-.buttonNew{
-  background-color: #c5a059;
 }

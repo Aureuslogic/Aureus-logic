@@ -15,10 +15,10 @@ export default function RiskDisclosurePage() {
       lastUpdated="January 2025"
     >
       <div className="mb-8">
-        <h2 className="text-3xl font-serif font-bold text-aureus-dark mb-4">
+        <h2 className="text-3xl font-serif font-bold text-ink mb-4">
           Aureus Logic
         </h2>
-        <h3 className="text-xl font-bold text-aureus-gold mb-6">
+        <h3 className="text-xl font-bold text-gold mb-6">
           Regulatory Positioning Statement
         </h3>
       </div>
@@ -134,8 +134,8 @@ export default function RiskDisclosurePage() {
         </p>
       </LegalSection>
 
-      <div className="mt-12 p-6 bg-aureus-bg border-l-4 border-aureus-gold rounded">
-        <p className="font-bold text-aureus-dark">
+      <div className="mt-12 p-6 bg-panel-2 border-l-4 border-gold rounded">
+        <p className="font-bold text-ink">
           By accessing or using Aureus Logic, you confirm your understanding of
           and acceptance of this regulatory position.
         </p>

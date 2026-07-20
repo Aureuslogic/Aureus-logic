@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       lastUpdated="January 2025"
     >
       <div className="mb-8">
-        <h2 className="text-3xl font-serif font-bold text-aureus-dark ">
+        <h2 className="text-3xl font-serif font-bold text-ink ">
           Aureus Logic
         </h2>
       </div>
@@ -142,8 +142,8 @@ export default function PrivacyPolicyPage() {
         </p>
       </LegalSection>
 
-      <div className="mt-12 p-6 bg-aureus-bg border-l-4 border-aureus-gold rounded">
-        <p className="font-bold text-aureus-dark">
+      <div className="mt-12 p-6 bg-panel-2 border-l-4 border-gold rounded">
+        <p className="font-bold text-ink">
           For questions regarding this Privacy Policy or to exercise your data
           rights, please contact us using the details provided on our website.
         </p>

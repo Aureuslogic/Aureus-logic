@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import Navigation from "@/components/layout/navigation";
-import Footer from "@/components/layout/footer";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,27 +29,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="font-sans antialiased selection:bg-aureus-gold selection:text-white">
+      <body className="font-sans antialiased selection:bg-gold selection:text-navy">
         {/* Vapi Widget Script */}
         <Script
           src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js"
           strategy="afterInteractive"
         />
-        <Navigation />
-
-        <main>{children}</main>
-        <Footer />
-
-        {/* Vapi Widget */}
-        <vapi-widget
-          public-key="6e2fdc9a-d3aa-4ffa-93d2-354175b9e9c2"
-          assistant-id="b97f25cc-f9bc-4f0f-a4e6-550c5b125d5d"
-          mode="voice"
-          main-label="Talk to Aureus Agent"
-          theme="light"
-          accent-color="#c5a059"
-           empty-voice-message="Click to start a voice conversation"
-        ></vapi-widget>
+        {children}
       </body>
     </html>
   );
